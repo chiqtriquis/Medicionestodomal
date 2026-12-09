@@ -1,0 +1,36 @@
+
+
+*******************************************************************************
+Wed Dec  9 14:17:08 2026
+
+
+FIT:    data read from 'E.csv' using 4:2
+        format = x:z
+        #datapoints = 8
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = m*x + b
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   m             b            
+   0 9.0248970000e+00   0.00e+00  1.27e+00    1.000000e+00   1.000000e+00
+   4 7.2196589160e-03  -7.29e-05  1.27e-04    9.768983e-01  -9.354288e-02
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 0.00721966
+rel. change during last iteration : -7.28774e-10
+
+degrees of freedom    (FIT_NDF)                        : 6
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.0346883
+variance of residuals (reduced chisquare) = WSSR/ndf   : 0.00120328
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+m               = 0.976898         +/- 0.02226      (2.278%)
+b               = -0.0935429       +/- 0.03311      (35.39%)
+
+correlation matrix of the fit parameters:
+                m      b      
+m               1.000 
+b               0.929  1.000 
